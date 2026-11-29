@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.60
+
+- Update https://github.com/mattpocock/skills digest to 255351f (#64)
+
 ## 0.1.59
 
 - Update https://github.com/mattpocock/skills digest to bbadaa6 (#63)
