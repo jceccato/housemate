@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.61
+
+- Update https://github.com/mattpocock/skills digest to adadb05 (#65)
+
 ## 0.1.60
 
 - Update https://github.com/mattpocock/skills digest to 255351f (#64)
