@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.62
+
+- Update https://github.com/mattpocock/skills digest to fe3b143 (#66)
+
 ## 0.1.61
 
 - Update https://github.com/mattpocock/skills digest to adadb05 (#65)
