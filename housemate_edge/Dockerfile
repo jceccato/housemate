@@ -113,7 +113,7 @@ COPY rootfs /
 # user-invoked. Only the commit is checked out, and the fetch refuses a commit
 # that is not the one named.
 # renovate: git-refs https://github.com/mattpocock/skills main
-ARG MATT_SKILLS_REVISION=fe3b143d813e0d9f0b22531e4e4c5f239745d643
+ARG MATT_SKILLS_REVISION=688f28b1fffc493a91d0d92f4a41ec1a8a853194
 COPY build/vendor_skills.py /tmp/vendor_skills.py
 RUN \
     git init -q /tmp/skills \
