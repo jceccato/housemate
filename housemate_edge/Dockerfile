@@ -10,7 +10,7 @@
 
 # hassio-addons Debian base, by tag and index digest. Renovate reads this line
 # (renovate.json, customManagers); keep its shape.
-ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.6.0@sha256:d33ea7a92d8d59a654658eb6d1ec9a312f09e80448417f55a494182707393339
+ARG BUILD_FROM=ghcr.io/hassio-addons/debian-base:9.7.0@sha256:d77044029ed08e5d62d9f6b081d6a537edf61d2a431905305fdc0548df85ae1b
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
